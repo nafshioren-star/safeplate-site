@@ -81,6 +81,18 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .pillar .ic{width:52px;height:52px;border-radius:14px;background:var(--o-t);color:var(--o-d);display:grid;place-items:center;margin-bottom:20px}
 .pillar h3{font-size:25px;margin-bottom:8px}
 .pillar p{margin:0;color:var(--body);font-size:15px}
+.diff .pillars{border-top:0;gap:16px}
+.diff .pillar{background:var(--g2);border:1px solid #454C55;border-radius:18px;padding:28px 24px 30px;margin:0;transition:border-color .15s,transform .15s}
+.diff .pillar:hover{border-color:rgba(255,91,20,.6);transform:translateY(-2px)}
+.diff .pillar .ic{background:rgba(255,91,20,.15);color:#FF8A50}
+.diff .pillar h3{font-size:26px;color:#F4F2EE}
+.diff .pillar p{color:#C9D0D8}
+@media(max-width:1000px){.diff .pillars{gap:14px}}
+.probimgs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.probimgs img,.wide,.stdimg{width:100%;border-radius:18px;object-fit:cover;box-shadow:0 24px 60px rgba(22,25,29,.16)}
+.probimgs img{aspect-ratio:4/5}
+.wide{aspect-ratio:2.4/1;margin-top:32px}
+.stdimg{aspect-ratio:4/5}
 /* before / after */
 .ba{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
 .cmp{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1045/1100;user-select:none;box-shadow:0 30px 70px rgba(22,25,29,.22);touch-action:pan-y}
@@ -100,7 +112,7 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .acard .n{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;color:var(--o-d);letter-spacing:.12em}
 .acard h3{font-size:28px;margin:14px 0 10px}.acard p{margin:0;color:var(--body);font-size:15.5px}
 /* standards */
-.std{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.std{display:grid;grid-template-columns:0.85fr 1.15fr;gap:64px;align-items:center}
 .stds{display:grid;gap:12px}
 .stdrow{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:#fff}
 .stdrow b{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;min-width:150px}
@@ -158,7 +170,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
  .aud{grid-template-columns:1fr}.cat img{max-width:260px}footer .top{grid-template-columns:1fr}section{padding:72px 0}
  .stdrow{flex-wrap:wrap;gap:6px 16px}.stdrow em{margin-left:0}
 }
-@media(max-width:600px){.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
+@media(max-width:600px){.probimgs{grid-template-columns:1fr}.wide{aspect-ratio:16/10}.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SafePlate BV", "url": "https://safeplate.net/", "email": "info@safeplate.net"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "de", "mainEntity": [{"@type": "Question", "name": "Warum Holzbohlen ersetzen, wenn sie doch funktionieren?", "acceptedAnswer": {"@type": "Answer", "text": "Holz kann die Last tragen, aber das hat seinen Preis. Bohlen verrotten und müssen ersetzt werden, sie müssen zugeschnitten und trocken gelagert werden, und im öffentlichen Raum wirken sie unordentlich und für Passanten unsicher. SafePlate gibt jeder Fußspindel ein modernes, einheitliches und professionelles Fundament."}}, {"@type": "Question", "name": "Warum nicht einfach eine Kunststoff-Schutzplatte?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Schutzplatte schützt nur den Untergrund. SafePlate ist 2-in-1: Lastverteilung und Oberflächenschutz in einem wiederverwendbaren Teil. Es schützt Gehwege, Fliesen, Marmor und Kopfsteinpflaster, überall dort, wo der Untergrund zählt."}}, {"@type": "Question", "name": "Es gibt schon Produkte dafür. Was ist anders?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, es gibt Produkte, die dieselbe Aufgabe erfüllen. SafePlate geht weiter: Es verbindet Lastverteilung und Oberflächenschutz mit einer großen Aufstandsfläche von Ø 340 mm, flach abfallenden Kanten, Signalorange und einem durchgehenden 360°-Reflexring. Alles in einem Teil, speziell für den öffentlichen Raum entwickelt."}}, {"@type": "Question", "name": "Passt es zu unseren Systemen?", "acceptedAnswer": {"@type": "Answer", "text": "Es ist für gängige Fußplatten von 150 × 150 mm ausgelegt. Die Zentriertasche hält die Fußspindel mittig, und Befestigungslöcher sichern sie. Eine mittige Last verteilt sich gleichmäßig über die gesamte Aufstandsfläche, sodass die Platte stabil bleibt. Gerne prüfen wir es gemeinsam mit Ihnen an Ihren Systemen."}}, {"@type": "Question", "name": "Ist es stark genug, und ist es zertifiziert?", "acceptedAnswer": {"@type": "Answer", "text": "Noch nicht zertifiziert. Es ist für eine Arbeitslast von 60 kN ausgelegt und auf ein Tragziel von 90 kN (1,5×) bemessen, aus schwer entflammbarem SMC-GFK. Unabhängige Prüfungen nach EN 12811-1, EN 74-3 und EN 13501-1 sind geplant. Nach der Prüfung erhalten Bauunternehmen dokumentierte Nachweise für Prüfer und Versicherer, was ein unsortiertes Stück Holz nicht leisten kann."}}, {"@type": "Question", "name": "Was bringt es einem Bauunternehmen?", "acceptedAnswer": {"@type": "Answer", "text": "Eine sauberere, professionellere Baustelle, die die Marke des Unternehmens in der Öffentlichkeit stärkt. Es erleichtert auch Prüfungen, da jede Fußspindel gut sichtbar ist und die Baustelle aufgeräumter wirkt. Ein Produkt, ausgelegt für jahrelange Wiederverwendung."}}]}</script>
@@ -181,7 +193,14 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <div class="stats" id="product"><div class="wrap"><div class="stat"><div class="v">Ø 340<small>mm</small></div><div class="l">Aufstandsfläche</div></div><div class="stat"><div class="v">60<small>kN</small></div><div class="l">Zielwert Arbeitslast</div></div><div class="stat"><div class="v">2-in-1</div><div class="l">Unterlegbohle + Schutzmatte</div></div><div class="stat"><div class="v">10–20<small>Jahre</small></div><div class="l">Ziel-Lebensdauer</div></div></div></div>
 <div class="statnote"><div class="wrap"><div class="sn">Zielwerte, unter dem Vorbehalt der endgültigen Konstruktion und unabhängiger Prüfungen.</div></div></div>
 
-<section><div class="wrap">
+<section class="prob"><div class="wrap">
+<p class="eyebrow">Das Problem heute</p>
+<h2>Restholz auf <span class="hl">öffentlichen Gehwegen.</span></h2>
+<p class="sub">In ganz Europa stehen Gerüstfußspindeln noch auf Holzresten: improvisiert, unordentlich und schwer zu prüfen, genau dort, wo Menschen gehen.</p>
+<div class="probimgs"><img src="/street-paris.jpg" alt="Gerüst auf einem Pariser Gehweg, Fußspindeln auf Holzklötzen" loading="lazy" width="900" height="1125"><img src="/street-lisbon.jpg" alt="Überdachter Durchgang in Lissabon, Fußspindeln auf Holz" loading="lazy" width="900" height="1125"></div>
+</div></section>
+
+<section class="dark diff"><div class="wrap">
 <p class="eyebrow">Der SafePlate-Unterschied</p>
 <h2>Konstruiert, <span class="hl">nicht improvisiert.</span></h2>
 <p class="sub">Fünf Gründe, warum ein professionelles Gerüst ein professionelles Fundament verdient.</p>
@@ -207,16 +226,18 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <section><div class="wrap">
 <p class="eyebrow">Für jede Baustelle</p>
 <h2>Wo der Untergrund <span class="hl">zählt.</span></h2>
-<div class="aud" style="margin-top:36px"><div class="acard"><div class="n">01</div><h3>Gerüstbauer</h3><p>Eine sauberere, schnellere und professionellere Baustelle. Kein Zuschneiden, Sortieren oder Entsorgen von Restholz, und ein Auftritt, der Ihre Marke stärkt.</p></div><div class="acard"><div class="n">02</div><h3>Kommunen &amp; öffentlicher Raum</h3><p>Gehwege, Plätze und historische Straßen bleiben geschützt. Ein ordentliches, einheitliches Bild, das Prüfungen erleichtert.</p></div><div class="acard"><div class="n">03</div><h3>Industrie &amp; Spezialprojekte</h3><p>Raffinerien, Petrochemie, Elektro- und Langzeitprojekte. Schwer entflammbares, isolierendes GFK, das nicht verrottet.</p></div></div>
+<img class="wide" src="/street-cobbles.jpg" alt="Gerüst mit orangefarbenem Netz in einer Kopfsteinpflasterstraße" loading="lazy" width="1800" height="750">
+<div class="aud" style="margin-top:28px"><div class="acard"><div class="n">01</div><h3>Gerüstbauer</h3><p>Eine sauberere, schnellere und professionellere Baustelle. Kein Zuschneiden, Sortieren oder Entsorgen von Restholz, und ein Auftritt, der Ihre Marke stärkt.</p></div><div class="acard"><div class="n">02</div><h3>Kommunen &amp; öffentlicher Raum</h3><p>Gehwege, Plätze und historische Straßen bleiben geschützt. Ein ordentliches, einheitliches Bild, das Prüfungen erleichtert.</p></div><div class="acard"><div class="n">03</div><h3>Industrie &amp; Spezialprojekte</h3><p>Raffinerien, Petrochemie, Elektro- und Langzeitprojekte. Schwer entflammbares, isolierendes GFK, das nicht verrottet.</p></div></div>
 </div></section>
 
 <section class="paper"><div class="wrap std">
+<img class="stdimg" src="/facade-net.jpg" alt="Eingerüstete Fassade hinter einer Straßenlaterne" loading="lazy" width="900" height="1125">
 <div>
 <p class="eyebrow">Für die Zertifizierung entwickelt</p>
 <h2>Ausgelegt für <span class="hl">unabhängige Prüfungen.</span></h2>
-<p class="sub" style="margin-bottom:0">Geplante Prüfungen, mit der Prüfstelle noch abzustimmen. Nach der Prüfung erhalten Bauunternehmen dokumentierte Nachweise für Prüfer und Versicherer.</p>
-</div>
+<p class="sub" style="margin-bottom:28px">Geplante Prüfungen, mit der Prüfstelle noch abzustimmen. Nach der Prüfung erhalten Bauunternehmen dokumentierte Nachweise für Prüfer und Versicherer.</p>
 <div class="stds"><div class="stdrow"><b>EN 12811-1</b><span>Leistung von Gerüsten</span><em>GEPLANT</em></div><div class="stdrow"><b>EN 74-3</b><span>Ebene Fußplatten</span><em>GEPLANT</em></div><div class="stdrow"><b>EN 13501-1</b><span>Brandklassifizierung · Ziel Klasse B</span><em>GEPLANT</em></div><p class="stdnote">Prüfungen geplant. SafePlate Solo ist noch nicht zertifiziert.</p></div>
+</div>
 </div></section>
 
 <section id="catalogue"><div class="wrap cat">

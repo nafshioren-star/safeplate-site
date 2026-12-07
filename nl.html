@@ -81,6 +81,18 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .pillar .ic{width:52px;height:52px;border-radius:14px;background:var(--o-t);color:var(--o-d);display:grid;place-items:center;margin-bottom:20px}
 .pillar h3{font-size:25px;margin-bottom:8px}
 .pillar p{margin:0;color:var(--body);font-size:15px}
+.diff .pillars{border-top:0;gap:16px}
+.diff .pillar{background:var(--g2);border:1px solid #454C55;border-radius:18px;padding:28px 24px 30px;margin:0;transition:border-color .15s,transform .15s}
+.diff .pillar:hover{border-color:rgba(255,91,20,.6);transform:translateY(-2px)}
+.diff .pillar .ic{background:rgba(255,91,20,.15);color:#FF8A50}
+.diff .pillar h3{font-size:26px;color:#F4F2EE}
+.diff .pillar p{color:#C9D0D8}
+@media(max-width:1000px){.diff .pillars{gap:14px}}
+.probimgs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.probimgs img,.wide,.stdimg{width:100%;border-radius:18px;object-fit:cover;box-shadow:0 24px 60px rgba(22,25,29,.16)}
+.probimgs img{aspect-ratio:4/5}
+.wide{aspect-ratio:2.4/1;margin-top:32px}
+.stdimg{aspect-ratio:4/5}
 /* before / after */
 .ba{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
 .cmp{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1045/1100;user-select:none;box-shadow:0 30px 70px rgba(22,25,29,.22);touch-action:pan-y}
@@ -100,7 +112,7 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .acard .n{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;color:var(--o-d);letter-spacing:.12em}
 .acard h3{font-size:28px;margin:14px 0 10px}.acard p{margin:0;color:var(--body);font-size:15.5px}
 /* standards */
-.std{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.std{display:grid;grid-template-columns:0.85fr 1.15fr;gap:64px;align-items:center}
 .stds{display:grid;gap:12px}
 .stdrow{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:#fff}
 .stdrow b{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;min-width:150px}
@@ -158,7 +170,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
  .aud{grid-template-columns:1fr}.cat img{max-width:260px}footer .top{grid-template-columns:1fr}section{padding:72px 0}
  .stdrow{flex-wrap:wrap;gap:6px 16px}.stdrow em{margin-left:0}
 }
-@media(max-width:600px){.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
+@media(max-width:600px){.probimgs{grid-template-columns:1fr}.wide{aspect-ratio:16/10}.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SafePlate BV", "url": "https://safeplate.net/", "email": "info@safeplate.net"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "nl", "mainEntity": [{"@type": "Question", "name": "Waarom houten planken vervangen als ze toch werken?", "acceptedAnswer": {"@type": "Answer", "text": "Hout kan de belasting dragen, maar dat heeft een prijs. Planken rotten en moeten vervangen worden, ze moeten op maat gezaagd en droog opgeslagen worden, en in de openbare ruimte zien ze er rommelig uit en voelen ze onveilig voor voorbijgangers. SafePlate geeft elke voetspindel een moderne, uniforme en professionele basis."}}, {"@type": "Question", "name": "Waarom niet gewoon een kunststof beschermmat?", "acceptedAnswer": {"@type": "Answer", "text": "Een mat beschermt alleen de ondergrond. SafePlate is 2-in-1: lastverdeling en bescherming van de ondergrond in één herbruikbaar onderdeel. Het beschermt bestrating, tegels, marmer en kinderkopjes, overal waar de ondergrond ertoe doet."}}, {"@type": "Question", "name": "Er zijn al producten die dit doen. Wat is het verschil?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, er zijn producten die hetzelfde doen. SafePlate gaat verder: het combineert lastverdeling en bescherming van de ondergrond met een groot draagvlak van Ø 340 mm, flauw aflopende randen, signaaloranje en een doorlopende 360° reflecterende ring. Alles in één onderdeel, speciaal ontworpen voor de openbare ruimte."}}, {"@type": "Question", "name": "Past het op onze systemen?", "acceptedAnswer": {"@type": "Answer", "text": "Het is ontworpen voor gangbare voetplaten van 150 × 150 mm. De centreerkamer houdt de voetspindel in het midden en bevestigingsgaten zetten hem vast. Een gecentreerde last verdeelt zich gelijkmatig over het hele draagvlak, zodat de plaat stabiel blijft. We controleren het graag samen met u op uw systemen."}}, {"@type": "Question", "name": "Is het sterk genoeg, en is het gecertificeerd?", "acceptedAnswer": {"@type": "Answer", "text": "Het is ontworpen voor een werklast van 60 kN en ontwikkeld voor een constructief doel van 90 kN (1,5×), in brandvertragend SMC-GVK. Onafhankelijke tests volgens EN 12811-1, EN 74-3 en EN 13501-1 zijn gepland. Na de tests heeft de aannemer gedocumenteerd bewijs voor inspecteurs en verzekeraars, iets wat een ongesorteerd stuk hout niet kan bieden."}}, {"@type": "Question", "name": "Wat levert het een aannemer op?", "acceptedAnswer": {"@type": "Answer", "text": "Een schonere, professionelere bouwplaats, die het merk van de aannemer versterkt in de ogen van het publiek. Het maakt inspecties ook makkelijker: elke voetspindel is duidelijk zichtbaar en de bouwplaats oogt georganiseerd. Eén product, ontworpen voor jarenlang hergebruik."}}]}</script>
@@ -181,7 +193,14 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <div class="stats" id="product"><div class="wrap"><div class="stat"><div class="v">Ø 340<small>mm</small></div><div class="l">Draagvlak</div></div><div class="stat"><div class="v">60<small>kN</small></div><div class="l">Doel werklast</div></div><div class="stat"><div class="v">2-in-1</div><div class="l">Onderlegplank + beschermmat</div></div><div class="stat"><div class="v">10–20<small>jaar</small></div><div class="l">Doel levensduur</div></div></div></div>
 <div class="statnote"><div class="wrap"><div class="sn">Ontwerpdoelen, onder voorbehoud van definitieve engineering en onafhankelijke tests.</div></div></div>
 
-<section><div class="wrap">
+<section class="prob"><div class="wrap">
+<p class="eyebrow">Het probleem vandaag</p>
+<h2>Sloophout op <span class="hl">openbare stoepen.</span></h2>
+<p class="sub">In heel Europa staan steigervoetspindels nog op stukken sloophout: geïmproviseerd, rommelig en moeilijk te inspecteren, precies waar mensen lopen.</p>
+<div class="probimgs"><img src="/street-paris.jpg" alt="Steiger op een stoep in Parijs, voetspindels op houtblokken" loading="lazy" width="900" height="1125"><img src="/street-lisbon.jpg" alt="Overdekte doorgang in Lissabon, voetspindels op hout" loading="lazy" width="900" height="1125"></div>
+</div></section>
+
+<section class="dark diff"><div class="wrap">
 <p class="eyebrow">Het SafePlate-verschil</p>
 <h2>Geëngineerd, <span class="hl">niet geïmproviseerd.</span></h2>
 <p class="sub">Vijf redenen waarom een professionele steiger een professionele fundering verdient.</p>
@@ -207,16 +226,18 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <section><div class="wrap">
 <p class="eyebrow">Voor elke bouwplaats</p>
 <h2>Waar de ondergrond <span class="hl">ertoe doet.</span></h2>
-<div class="aud" style="margin-top:36px"><div class="acard"><div class="n">01</div><h3>Steigerbouwers</h3><p>Een schonere, snellere en professionelere bouwplaats. Geen zagen, sorteren of afvoeren van sloophout, en een uitstraling die uw merk versterkt.</p></div><div class="acard"><div class="n">02</div><h3>Gemeenten &amp; openbare ruimte</h3><p>Stoepen, pleinen en historische straten blijven beschermd. Een nette, uniforme uitstraling die inspecties makkelijker maakt.</p></div><div class="acard"><div class="n">03</div><h3>Industrie &amp; specialistische projecten</h3><p>Raffinaderijen, petrochemie, elektrotechniek en langlopende projecten. Brandvertragend, isolerend GVK dat niet rot.</p></div></div>
+<img class="wide" src="/street-cobbles.jpg" alt="Steiger met oranje net in een straat met kinderkopjes" loading="lazy" width="1800" height="750">
+<div class="aud" style="margin-top:28px"><div class="acard"><div class="n">01</div><h3>Steigerbouwers</h3><p>Een schonere, snellere en professionelere bouwplaats. Geen zagen, sorteren of afvoeren van sloophout, en een uitstraling die uw merk versterkt.</p></div><div class="acard"><div class="n">02</div><h3>Gemeenten &amp; openbare ruimte</h3><p>Stoepen, pleinen en historische straten blijven beschermd. Een nette, uniforme uitstraling die inspecties makkelijker maakt.</p></div><div class="acard"><div class="n">03</div><h3>Industrie &amp; specialistische projecten</h3><p>Raffinaderijen, petrochemie, elektrotechniek en langlopende projecten. Brandvertragend, isolerend GVK dat niet rot.</p></div></div>
 </div></section>
 
 <section class="paper"><div class="wrap std">
+<img class="stdimg" src="/facade-net.jpg" alt="Gevel in de steigers achter een straatlantaarn" loading="lazy" width="900" height="1125">
 <div>
 <p class="eyebrow">Gemaakt om te certificeren</p>
 <h2>Ontworpen voor <span class="hl">onafhankelijke tests.</span></h2>
-<p class="sub" style="margin-bottom:0">Geplande tests, nog te bevestigen met de keuringsinstantie. Na de tests heeft de aannemer gedocumenteerd bewijs voor inspecteurs en verzekeraars.</p>
-</div>
+<p class="sub" style="margin-bottom:28px">Geplande tests, nog te bevestigen met de keuringsinstantie. Na de tests heeft de aannemer gedocumenteerd bewijs voor inspecteurs en verzekeraars.</p>
 <div class="stds"><div class="stdrow"><b>EN 12811-1</b><span>Prestaties van steigers</span><em>GEPLAND</em></div><div class="stdrow"><b>EN 74-3</b><span>Vlakke voetplaten</span><em>GEPLAND</em></div><div class="stdrow"><b>EN 13501-1</b><span>Brandclassificatie · doel klasse B</span><em>GEPLAND</em></div><p class="stdnote">Tests gepland. SafePlate Solo is nog niet gecertificeerd.</p></div>
+</div>
 </div></section>
 
 <section id="catalogue"><div class="wrap cat">

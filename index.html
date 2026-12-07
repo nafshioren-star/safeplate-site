@@ -81,6 +81,18 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .pillar .ic{width:52px;height:52px;border-radius:14px;background:var(--o-t);color:var(--o-d);display:grid;place-items:center;margin-bottom:20px}
 .pillar h3{font-size:25px;margin-bottom:8px}
 .pillar p{margin:0;color:var(--body);font-size:15px}
+.diff .pillars{border-top:0;gap:16px}
+.diff .pillar{background:var(--g2);border:1px solid #454C55;border-radius:18px;padding:28px 24px 30px;margin:0;transition:border-color .15s,transform .15s}
+.diff .pillar:hover{border-color:rgba(255,91,20,.6);transform:translateY(-2px)}
+.diff .pillar .ic{background:rgba(255,91,20,.15);color:#FF8A50}
+.diff .pillar h3{font-size:26px;color:#F4F2EE}
+.diff .pillar p{color:#C9D0D8}
+@media(max-width:1000px){.diff .pillars{gap:14px}}
+.probimgs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.probimgs img,.wide,.stdimg{width:100%;border-radius:18px;object-fit:cover;box-shadow:0 24px 60px rgba(22,25,29,.16)}
+.probimgs img{aspect-ratio:4/5}
+.wide{aspect-ratio:2.4/1;margin-top:32px}
+.stdimg{aspect-ratio:4/5}
 /* before / after */
 .ba{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
 .cmp{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1045/1100;user-select:none;box-shadow:0 30px 70px rgba(22,25,29,.22);touch-action:pan-y}
@@ -100,7 +112,7 @@ header nav>a:hover{color:var(--ink);background:var(--paper)}
 .acard .n{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;color:var(--o-d);letter-spacing:.12em}
 .acard h3{font-size:28px;margin:14px 0 10px}.acard p{margin:0;color:var(--body);font-size:15.5px}
 /* standards */
-.std{display:grid;grid-template-columns:1fr 1.15fr;gap:64px;align-items:center}
+.std{display:grid;grid-template-columns:0.85fr 1.15fr;gap:64px;align-items:center}
 .stds{display:grid;gap:12px}
 .stdrow{display:flex;align-items:center;gap:20px;border:1px solid var(--line);border-radius:14px;padding:20px 22px;background:#fff}
 .stdrow b{font-family:'Barlow Condensed',sans-serif;font-size:28px;font-weight:800;min-width:150px}
@@ -158,7 +170,7 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
  .aud{grid-template-columns:1fr}.cat img{max-width:260px}footer .top{grid-template-columns:1fr}section{padding:72px 0}
  .stdrow{flex-wrap:wrap;gap:6px 16px}.stdrow em{margin-left:0}
 }
-@media(max-width:600px){.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
+@media(max-width:600px){.probimgs{grid-template-columns:1fr}.wide{aspect-ratio:16/10}.wrap{padding:0 20px}.pillars{grid-template-columns:1fr}.faq-list summary{font-size:16px;padding:18px 16px}.faq-list .ans{padding:0 16px 18px 16px}.stat .v{font-size:38px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "SafePlate BV", "url": "https://safeplate.net/", "email": "info@safeplate.net"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Why replace timber boards when they already work?", "acceptedAnswer": {"@type": "Answer", "text": "Timber can carry the load, but it comes at a cost. Boards rot and need replacing, they have to be cut and stored under cover, and in public space they look untidy and feel unsafe to walk past. SafePlate gives every base jack a modern, consistent and professional foundation."}}, {"@type": "Question", "name": "Why not just use a plastic protection pad?", "acceptedAnswer": {"@type": "Answer", "text": "A pad only protects the surface. SafePlate is a 2-in-1: load distribution and surface protection in one reusable part. It protects pavements, tiles, marble and cobblestones, wherever the surface matters."}}, {"@type": "Question", "name": "Other products already do this. What’s different?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, there are products that do the same job. SafePlate goes further: it combines load distribution and surface protection with a large Ø 340 mm footprint, gently sloped edges, safety orange and a continuous 360° reflective ring. All in one part, designed specifically for public space."}}, {"@type": "Question", "name": "Does it fit our systems?", "acceptedAnswer": {"@type": "Answer", "text": "It is designed for common 150 × 150 mm base plates. The locator pocket keeps the base jack centred, and fixing holes hold it in place. A centred load spreads evenly across the whole footprint, so the plate stays stable. We would welcome the chance to check it against your systems."}}, {"@type": "Question", "name": "Is it strong enough, and is it certified?", "acceptedAnswer": {"@type": "Answer", "text": "It is designed for a 60 kN working load and engineered to a 90 kN structural target (1.5×), in fire-retardant SMC GRP. Independent testing to EN 12811-1, EN 74-3 and EN 13501-1 is planned. Once tested, it gives contractors documented evidence for inspectors and insurers, something an ungraded timber offcut can’t provide."}}, {"@type": "Question", "name": "What does it bring to a contractor?", "acceptedAnswer": {"@type": "Answer", "text": "It gives contractors a cleaner, more professional site, strengthening their brand in the eyes of the public. It also makes inspections easier, as every base jack is clearly visible and the site looks more organised. One product, designed for years of reuse."}}]}</script>
@@ -181,7 +193,14 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <div class="stats" id="product"><div class="wrap"><div class="stat"><div class="v">Ø 340<small>mm</small></div><div class="l">Footprint</div></div><div class="stat"><div class="v">60<small>kN</small></div><div class="l">Working load target</div></div><div class="stat"><div class="v">2-in-1</div><div class="l">Sole board + scratch pad</div></div><div class="stat"><div class="v">10–20<small>yrs</small></div><div class="l">Design life target</div></div></div></div>
 <div class="statnote"><div class="wrap"><div class="sn">Design targets, subject to final engineering and independent testing.</div></div></div>
 
-<section><div class="wrap">
+<section class="prob"><div class="wrap">
+<p class="eyebrow">The problem today</p>
+<h2>Scrap wood on <span class="hl">public pavements.</span></h2>
+<p class="sub">Across Europe, scaffold base jacks still stand on timber offcuts: improvised, untidy and hard to inspect, right where people walk.</p>
+<div class="probimgs"><img src="/street-paris.jpg" alt="Scaffolding on a Paris pavement, base jacks on timber blocks" loading="lazy" width="900" height="1125"><img src="/street-lisbon.jpg" alt="Covered walkway in Lisbon, base jacks on timber" loading="lazy" width="900" height="1125"></div>
+</div></section>
+
+<section class="dark diff"><div class="wrap">
 <p class="eyebrow">The SafePlate difference</p>
 <h2>Engineered, <span class="hl">not improvised.</span></h2>
 <p class="sub">Five reasons a professional scaffold deserves a professional foundation.</p>
@@ -207,16 +226,18 @@ footer ul a{text-decoration:none}footer ul a:hover{color:#fff}
 <section><div class="wrap">
 <p class="eyebrow">Built for every site</p>
 <h2>Where the surface <span class="hl">matters.</span></h2>
-<div class="aud" style="margin-top:36px"><div class="acard"><div class="n">01</div><h3>Scaffolding contractors</h3><p>A cleaner, faster and more professional site. No cutting, sorting or disposing of scrap wood, and a look that strengthens your brand in public.</p></div><div class="acard"><div class="n">02</div><h3>Municipalities &amp; public space</h3><p>Pavements, squares and historic streets stay protected. A tidy, uniform look that makes site and municipal inspections easier.</p></div><div class="acard"><div class="n">03</div><h3>Industrial &amp; specialist sites</h3><p>Refinery, petrochemical, electrical and long-duration projects. Fire-retardant, insulating GRP that won’t rot.</p></div></div>
+<img class="wide" src="/street-cobbles.jpg" alt="Scaffolding with orange netting on a cobblestone street" loading="lazy" width="1800" height="750">
+<div class="aud" style="margin-top:28px"><div class="acard"><div class="n">01</div><h3>Scaffolding contractors</h3><p>A cleaner, faster and more professional site. No cutting, sorting or disposing of scrap wood, and a look that strengthens your brand in public.</p></div><div class="acard"><div class="n">02</div><h3>Municipalities &amp; public space</h3><p>Pavements, squares and historic streets stay protected. A tidy, uniform look that makes site and municipal inspections easier.</p></div><div class="acard"><div class="n">03</div><h3>Industrial &amp; specialist sites</h3><p>Refinery, petrochemical, electrical and long-duration projects. Fire-retardant, insulating GRP that won’t rot.</p></div></div>
 </div></section>
 
 <section class="paper"><div class="wrap std">
+<img class="stdimg" src="/facade-net.jpg" alt="Scaffolded facade behind a street lamp" loading="lazy" width="900" height="1125">
 <div>
 <p class="eyebrow">Built to be certified</p>
 <h2>Designed for <span class="hl">independent testing.</span></h2>
-<p class="sub" style="margin-bottom:0">Planned testing, to be confirmed with the test body. Once tested, contractors get documented evidence for inspectors and insurers.</p>
-</div>
+<p class="sub" style="margin-bottom:28px">Planned testing, to be confirmed with the test body. Once tested, contractors get documented evidence for inspectors and insurers.</p>
 <div class="stds"><div class="stdrow"><b>EN 12811-1</b><span>Scaffold performance</span><em>PLANNED</em></div><div class="stdrow"><b>EN 74-3</b><span>Plain base plates</span><em>PLANNED</em></div><div class="stdrow"><b>EN 13501-1</b><span>Fire classification · Class B target</span><em>PLANNED</em></div><p class="stdnote">Testing planned. SafePlate Solo is not yet certified.</p></div>
+</div>
 </div></section>
 
 <section id="catalogue"><div class="wrap cat">
